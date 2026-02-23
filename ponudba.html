@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SERVICE | ŠTRKI CAR WASH & DETAILING</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="ponudba.css">
+</head>
+<body>
+
+<header class="main-header">
+    <div class="header-container">
+        <a href="index.html" class="logo-section">
+            <div class="logo-icon"></div>
+            <div class="logo-text">
+                <div class="logo-main">ŠTRKI</div>
+                <div class="logo-sub">CAR WASH & DETAILING</div>
+            </div>
+        </a>
+        <nav>
+            <ul>
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="ponudba.html">STORITVE</a></li>
+                <li><a href="kontakt.html">REZERVIRAJ</a></li>
+            </ul>
+        </nav>
+        <button class="mobile-menu-btn" aria-label="Odpri meni">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </div>
+    <div class="header-line"></div>
+</header>
+
+<main>
+    <section class="services-hero">
+        <h1 class="main-headline">
+            <span>NAŠE STORITVE</span>
+        </h1>
+        <p class="hero-description">
+            Vrhunska nega za vaše vozilo. Izberite storitev, ki jo potrebujete.
+        </p>
+    </section>
+
+    <section class="services-grid">
+        <div class="service-card">
+            <div class="service-card-image">
+                <img src="img/slika1.jpg" alt="Osnovno čiščenje">
+            </div>
+            <h3>OSNOVNO čiščenj</h3>
+            <p>Hitra in temeljita osvežitev za vaš avto. Paket vključuje zunanje ročno pranje, čiščenje platišč, sesanje notranjosti ter brisanje prahu in stekel. Idealna izbira za redno vzdrževanje sijaja in čistoče v manj kot eni uri.</p>
+            <span class="price">Od 50€</span>
+        </div>
+        <div class="service-card">
+            <div class="service-card-image">
+                <img src="img/slika2.jpg" alt="Standard paket">
+            </div>
+            <h3>Service name 2</h3>
+            <p>Short description of what this service includes.</p>
+            <span class="price">Od 80€</span>
+        </div>
+        <div class="service-card">
+            <div class="service-card-image">
+                <img src="img/slika5.jpg" alt="Premium paket">
+            </div>
+            <h3>Service name 3</h3>
+            <p>Short description of what this service includes.</p>
+            <span class="price">Od 120€</span>
+        </div>
+        <div class="service-card">
+            <div class="service-card-image">
+                <img src="img/slika3.jpg" alt="Deluxe paket">
+            </div>
+            <h3>Service name 4</h3>
+            <p>Short description of what this service includes.</p>
+            <span class="price">Od 150€</span>
+        </div>
+        <div class="service-card">
+            <div class="service-card-image">
+                <img src="img/slika4.jpg" alt="Kompletna nega">
+            </div>
+            <h3>Service name 5</h3>
+            <p>Short description of what this service includes.</p>
+            <span class="price">Od 200€</span>
+        </div>
+    </section>
+</main>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    const header = document.querySelector('.main-header');
+    const mobileBtn = document.querySelector('.mobile-menu-btn');
+    const nav = document.querySelector('nav');
+    if (header) window.addEventListener('scroll', function() { header.classList.toggle('scrolled', window.scrollY > 50); });
+    if (mobileBtn && nav) mobileBtn.addEventListener('click', function() { nav.classList.toggle('open'); mobileBtn.classList.toggle('active'); });
+});
+</script>
+</body>
+</html>

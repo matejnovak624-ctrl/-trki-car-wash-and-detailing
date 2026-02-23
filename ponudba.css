@@ -1,0 +1,111 @@
+/* Services page – extends style.css (index) */
+
+.services-hero {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 70px 60px 40px;
+}
+
+.services-hero .main-headline {
+    font-family: var(--font-serif);
+    font-size: clamp(36px, 4vw, 48px);
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 16px;
+}
+
+.services-hero .hero-description {
+    font-size: 16px;
+    font-weight: 300;
+    color: var(--gray-400);
+    margin-top: 10px;
+    margin-bottom: 0;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));
+    gap: 36px;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 60px 80px;
+}
+
+.service-card {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    padding: 48px 44px;
+    transition: border-color 0.3s ease, background 0.3s ease, transform 0.3s ease;
+    text-align: left;
+}
+
+.service-card:hover {
+    border-color: rgba(255, 255, 255, 0.4);
+    background: rgba(255, 255, 255, 0.06);
+    transform: translateY(-4px);
+}
+
+.service-card h3 {
+    font-family: var(--font-sans);
+    font-size: 20px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    color: var(--white);
+    text-transform: uppercase;
+    margin: 0 0 12px 0;
+}
+
+.service-card p {
+    font-family: var(--font-sans);
+    font-size: 14px;
+    font-weight: 300;
+    line-height: 1.6;
+    color: rgba(255, 255, 255, 0.8);
+    margin: 0 0 20px 0;
+}
+
+.service-card .price {
+    font-family: var(--font-sans);
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--white);
+    letter-spacing: 0.5px;
+}
+
+.service-card-image {
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    border-radius: 6px;
+    overflow: hidden;
+    margin-bottom: 20px;
+}
+
+.service-card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .services-hero {
+        padding: 55px 40px 30px;
+    }
+    
+    .services-grid {
+        padding: 0 40px 60px;
+    }
+}
+
+@media (max-width: 768px) {
+    .services-hero {
+        padding: 45px 30px 25px;
+    }
+    
+    .services-grid {
+        grid-template-columns: 1fr;
+        padding: 0 30px 50px;
+    }
+}
